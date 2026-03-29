@@ -32,8 +32,6 @@ class Program
 
         halo.SapaUser<string>("Gana155"); 
 
-        halo.SapaUser<string>("Gana155");
-
         DataGeneric<string> dataGeneric = new DataGeneric<string>("103082400002");
         dataGeneric.PrintData();
     }
